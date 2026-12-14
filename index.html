@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for My Digital Wallet (com.aistudio.clearledger.vkpqzm) — Personal Finance Management Android Application." />
+  <title>Privacy Policy — My Digital Wallet</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --primary: #059669;
+      --primary-dark: #047857;
+      --primary-soft: #ecfdf5;
+      --border: #e2e8f0;
+      --accent-blue: #0284c7;
+      --accent-blue-soft: #f0f9ff;
+      --shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-subtle: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --primary: #34d399;
+        --primary-dark: #10b981;
+        --primary-soft: rgba(16, 185, 129, 0.14);
+        --border: #1f2937;
+        --accent-blue: #38bdf8;
+        --accent-blue-soft: rgba(56, 189, 248, 0.12);
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #064e3b 0%, #059669 58%, #0284c7 100%);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    .hero p {
+      margin: 0;
+      opacity: 0.94;
+      font-size: 1rem;
+      max-width: 68ch;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.875rem;
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      opacity: 0.82;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .toc {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 22px;
+    }
+
+    .toc h2 {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    .toc ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 6px 18px;
+      font-size: 0.92rem;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    h2.section-title {
+      margin: 0 0 12px;
+      font-size: 1.28rem;
+      font-weight: 750;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 6px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    ul, ol {
+      margin: 6px 0 14px;
+      padding-left: 22px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: var(--primary-soft);
+      padding: 14px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .callout.info {
+      border-left-color: var(--accent-blue);
+      background: var(--accent-blue-soft);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 8px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-subtle);
+      color: var(--text);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-subtle);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .contact-item span.label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 640px) {
+      .hero, .card {
+        padding: 20px 18px;
+      }
+      th, td {
+        padding: 10px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .card, .hero {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+      }
+      .hero {
+        background: #064e3b !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge">Google Play Policy Compliant</span>
+        <span class="badge">Android Personal Finance</span>
+        <span class="badge">No Ad Trackers • Data Never Sold</span>
+      </div>
+      <h1>Privacy Policy — My Digital Wallet</h1>
+      <p>
+        This Privacy Policy explains how <strong>My Digital Wallet Studio</strong> collects, uses, stores,
+        protects, and gives you control over your information when you use the <strong>My Digital Wallet</strong>
+        Android application.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <strong>Package Name</strong>
+          <code>com.aistudio.clearledger.vkpqzm</code>
+        </div>
+        <div class="meta-item">
+          <strong>Effective &amp; Updated Date</strong>
+          December 14, 2026
+        </div>
+        <div class="meta-item">
+          <strong>Developer</strong>
+          My Digital Wallet Studio
+        </div>
+        <div class="meta-item">
+          <strong>Privacy Contact</strong>
+          support.myapps.a2i@gmail.com
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <h2>Quick Navigation</h2>
+      <ul>
+        <li><a href="#overview">1. Overview &amp; Usage Modes</a></li>
+        <li><a href="#data-collected">2. Information We Collect &amp; Process</a></li>
+        <li><a href="#how-used">3. How We Use Your Information</a></li>
+        <li><a href="#storage-security">4. Data Storage, Sync &amp; Security</a></li>
+        <li><a href="#third-party">5. Third-Party Services &amp; APIs</a></li>
+        <li><a href="#permissions">6. Android Permissions Explained</a></li>
+        <li><a href="#google-api">7. Google API Limited Use Disclosure</a></li>
+        <li><a href="#data-safety">8. Google Play Data Safety Summary</a></li>
+        <li><a href="#retention-deletion">9. Data Retention &amp; Deletion Rights</a></li>
+        <li><a href="#children-changes">10. Children’s Privacy &amp; Policy Updates</a></li>
+        <li><a href="#contact">11. Contact &amp; Support</a></li>
+      </ul>
+    </nav>
+
+    <section id="overview" class="card">
+      <h2 class="section-title"><span class="section-num">1</span> Overview &amp; Usage Modes</h2>
+      <p>
+        <strong>My Digital Wallet</strong> is a personal finance management app designed for income, expense,
+        and transfer tracking, multi-currency financial accounts, credit card and loan management, savings goals,
+        asset and liability tracking, interpersonal debt ledgers, financial reports, and optional AI-assisted insights.
+      </p>
+      <p>You can use the app in two distinct modes depending on your privacy preferences:</p>
+      <ul>
+        <li>
+          <strong>Personal Vault (Offline / Local-Only Mode):</strong> You may continue without signing in.
+          In this mode, no Google account or Firebase Authentication session is created, and your financial ledger
+          is saved strictly in private storage on your device.
+        </li>
+        <li>
+          <strong>Cloud-Synced Account Mode (Google Sign-In):</strong> You may sign in with your Google account
+          via Android Credential Manager and Firebase Authentication to store your financial records in your private,
+          account-isolated Cloud Firestore workspace and optionally synchronize backups to your own Google Drive.
+        </li>
+      </ul>
+      <div class="callout">
+        <strong>Core Commitment:</strong> We do <strong>not</strong> display third-party advertisements, do
+        <strong>not</strong> embed ad-tracking SDKs, and do <strong>not</strong> sell, rent, or trade your personal
+        or financial data to data brokers or third parties.
+      </div>
+    </section>
+
+    <section id="data-collected" class="card">
+      <h2 class="section-title"><span class="section-num">2</span> Information We Collect &amp; Process</h2>
+
+      <h3>2.1 Account &amp; Profile Information (Google Sign-In Mode Only)</h3>
+      <ul>
+        <li><strong>Google Account Identifiers:</strong> Display name, email address, Google profile photo URL, and Firebase Authentication User ID (UID) obtained when you sign in with Google.</li>
+        <li><strong>Custom Profile Photo:</strong> If you choose or capture a custom avatar, it is cropped and resized on-device (up to 150 KB base64) and saved to your user profile.</li>
+      </ul>
+
+      <h3>2.2 User-Entered Financial &amp; Ledger Data</h3>
+      <p>All financial records in the app are entered or imported directly by you and may include:</p>
+      <ul>
+        <li><strong>Financial Accounts &amp; Institutions:</strong> Account names, types (cash, bank, mobile financial service, wallet, credit card, savings, investment, loan, receivable/payable), institution/branch names, routing numbers, credit limits, billing cycle/due days, and optional last 4 account/card digits (we do <strong>not</strong> collect full card numbers, CVVs, or bank login passwords).</li>
+        <li><strong>Transactions &amp; Recurring Rules:</strong> Income, expenses, transfers, credit card charges/payments, loan disbursements/repayments, savings contributions/withdrawals, balance adjustments, merchant names, notes, categories, tags, payment methods, timestamps, and optional receipt photos.</li>
+        <li><strong>Planning &amp; Wealth Records:</strong> Budgets and sub-category splits, savings goals and contribution logs, formal loans and EMI payments, credit card statements, assets, liabilities, net worth snapshots, and interpersonal debts (lent/borrowed contact names, optional phone numbers, and settlement history).</li>
+        <li><strong>Audit &amp; In-App Alert Logs:</strong> Change history logs (creation, edits, deletions, reconciliations) and local alert notifications (such as budget threshold warnings).</li>
+      </ul>
+
+      <h3>2.3 Photos &amp; Receipt Attachments (Optional)</h3>
+      <p>
+        If you attach a receipt to a transaction or update your profile avatar, you may select an image using
+        Android’s zero-permission Photo Picker or take a photo with your camera. Receipt binaries are stored locally
+        or, when Google Drive Sync is enabled, uploaded to your personal Google Drive storage.
+      </p>
+
+      <h3>2.4 Country, Currency &amp; Exchange Rate Signals</h3>
+      <ul>
+        <li><strong>Onboarding Country Detection:</strong> To pre-select your default country and reporting currency without requesting GPS location permission, the app reads your device SIM/network ISO country code (<code>TelephonyManager</code>), device locale, and time zone, and may perform an optional brief HTTPS country lookup via public IP geolocation endpoints (<code>ipwho.is</code> / <code>api.country.is</code>).</li>
+        <li><strong>Live Exchange Rates:</strong> When refreshing multi-currency rates, the app queries <code>open.er-api.com</code> using standard HTTPS requests. No personal or ledger data is transmitted in these requests.</li>
+      </ul>
+
+      <h3>2.5 Optional AI Financial Assistant Data</h3>
+      <p>
+        When you explicitly use the <strong>AI Financial Assistant</strong>, request a <strong>Comprehensive Audit</strong>,
+        or tap <strong>AI Category Suggestion</strong>, the app sends your prompt along with a sanitized financial context
+        summary (aggregated balances, categories, cashflow, budgets, goals, loans, and debts) to
+        <strong>Firebase AI Logic (Google Gemini models)</strong>. Authentication tokens, PIN values, and unrelated secrets
+        are never included in AI prompts.
+      </p>
+
+      <h3>2.6 App Security &amp; Integrity Data</h3>
+      <p>
+        To protect backend services from unauthorized automated traffic, release builds use
+        <strong>Firebase App Check with Google reCAPTCHA Enterprise</strong>, which may process device/app attestation
+        signals as required by Google Play and Firebase security infrastructure.
+      </p>
+    </section>
+
+    <section id="how-used" class="card">
+      <h2 class="section-title"><span class="section-num">3</span> How We Use Your Information</h2>
+      <ul>
+        <li><strong>Deliver Core Finance Features:</strong> Calculate double-entry account balances, multi-currency conversions, budgets, savings progress, loan schedules, net worth snapshots, and visual financial reports.</li>
+        <li><strong>Synchronize &amp; Back Up Your Data:</strong> Keep your records synchronized across sessions in Cloud Firestore (when signed in) and optionally back up snapshots and receipt attachments to your Google Drive.</li>
+        <li><strong>Provide Optional AI Insights:</strong> Generate plain-language financial audits, category suggestions, and Q&amp;A responses when initiated by you.</li>
+        <li><strong>Import &amp; Export Portability:</strong> Generate user-initiated CSV, Excel (<code>.xls</code>), PDF, and JSON backups or import CSV transaction files.</li>
+        <li><strong>Protect Access &amp; Prevent Abuse:</strong> Enforce owner-only database access rules, optional on-device PIN/biometric app lock, and Firebase App Check verification.</li>
+      </ul>
+    </section>
+
+    <section id="storage-security" class="card">
+      <h2 class="section-title"><span class="section-num">4</span> Data Storage, Sync &amp; Security</h2>
+      <ul>
+        <li>
+          <strong>Cloud Firestore (Signed-In Users):</strong> Stored under your private tenant path
+          (<code>/users/{userId}/...</code>) with strict owner-only Firestore Security Rules that reject unauthenticated
+          requests and prevent cross-user reads, writes, or user enumeration. Data is encrypted in transit via HTTPS/TLS
+          and encrypted at rest by Google Cloud / Firebase infrastructure.
+        </li>
+        <li>
+          <strong>Personal Vault (Offline Users):</strong> Stored locally inside the app’s private Android data directory
+          (<code>clearledger_local_vault_v1.json</code>) using atomic file writes and protected by Android OS app sandboxing.
+        </li>
+        <li>
+          <strong>Google Drive Backup (Optional):</strong> When enabled, structured JSON vault backups
+          (<code>clearledger_vault_v1.json</code>), up to 8 rolling snapshots, and SHA-256 deduplicated receipt files
+          are transferred over HTTPS/TLS directly into your Google Drive (hidden <code>appDataFolder</code> and a
+          user-visible <code>My Digital Wallet Vault</code> folder).
+        </li>
+        <li>
+          <strong>On-Device App Lock:</strong> You can enable an optional 4–6 digit PIN lock and Android
+          <code>BiometricPrompt</code> authentication. Biometric verification is handled exclusively by the Android OS
+          hardware keystore and never leaves your device.
+        </li>
+        <li>
+          <strong>Local Exports:</strong> CSV, Excel, PDF, and JSON files exported by you are written to locations you choose
+          via Android’s Storage Access Framework or Share Sheet. You are responsible for safeguarding exported files once
+          saved outside the app.
+        </li>
+      </ul>
+      <div class="callout info">
+        <strong>Security Transparency Note:</strong> Vault JSON files stored locally on-device or backed up to your
+        Google Drive rely on Android app sandboxing, Google Drive account authentication, HTTPS/TLS transport encryption,
+        and Google-managed at-rest encryption rather than an additional client-side passphrase encryption layer. We
+        recommend securing your device with a strong screen lock and enabling 2-Step Verification on your Google account.
+      </div>
+    </section>
+
+    <section id="third-party" class="card">
+      <h2 class="section-title"><span class="section-num">5</span> Third-Party Services &amp; Data Sharing</h2>
+      <p>
+        We do <strong>not</strong> share your personal or financial data with third parties for marketing or advertising.
+        Data is processed solely by the following infrastructure providers to operate requested app features:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service Provider</th>
+              <th>Purpose</th>
+              <th>Data Processed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google Firebase Authentication &amp; Cloud Firestore</strong></td>
+              <td>User sign-in &amp; owner-isolated cloud ledger storage (Signed-In Mode)</td>
+              <td>Google account profile info, UID, user-entered financial records, audit logs</td>
+            </tr>
+            <tr>
+              <td><strong>Google Drive API v3</strong></td>
+              <td>Optional user-authorized vault backup &amp; receipt sync</td>
+              <td>Vault JSON snapshots &amp; receipt attachments stored in your own Drive</td>
+            </tr>
+            <tr>
+              <td><strong>Firebase AI Logic (Gemini)</strong></td>
+              <td>Optional AI chat, financial audit &amp; category suggestion</td>
+              <td>User prompt &amp; sanitized financial summary context (no auth tokens/PINs)</td>
+            </tr>
+            <tr>
+              <td><strong>Firebase App Check / reCAPTCHA Enterprise</strong></td>
+              <td>API abuse prevention &amp; app attestation</td>
+              <td>App integrity &amp; device attestation tokens</td>
+            </tr>
+            <tr>
+              <td><strong>ExchangeRate-API (<code>open.er-api.com</code>)</strong></td>
+              <td>Public foreign currency exchange rate updates</td>
+              <td>Standard HTTPS connection metadata only (no ledger data)</td>
+            </tr>
+            <tr>
+              <td><strong>IP Country Lookup (<code>ipwho.is</code> / <code>api.country.is</code>)</strong></td>
+              <td>Optional country ISO detection during first-time setup</td>
+              <td>Standard HTTPS request IP address only (no ledger data)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="permissions" class="card">
+      <h2 class="section-title"><span class="section-num">6</span> Android Permissions Explained</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used for cloud database sync, Google Sign-In, optional Google Drive backup, live exchange rate sync, AI Assistant queries, and optional onboarding country lookup.</li>
+        <li><code>USE_BIOMETRIC</code>: Used solely when you enable biometric unlock for the in-app security gate.</li>
+        <li><code>CAMERA</code> (Optional): Requested at runtime only when you choose to photograph a receipt or profile image. You can deny this permission and continue using all other features or pick existing images via Android’s zero-permission Photo Picker.</li>
+        <li><strong>No Broad Storage or Precise Location Permissions:</strong> The app does <strong>not</strong> request <code>ACCESS_FINE_LOCATION</code>, <code>READ_EXTERNAL_STORAGE</code>, or <code>READ_MEDIA_IMAGES</code>.</li>
+      </ul>
+    </section>
+
+    <section id="google-api" class="card">
+      <h2 class="section-title"><span class="section-num">7</span> Google API Services User Data Policy (Limited Use)</h2>
+      <p>
+        My Digital Wallet’s use and transfer to any other app of information received from Google APIs (including
+        Google Drive <code>drive.appdata</code> and <code>drive.file</code> scopes) strictly adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+          Google API Services User Data Policy
+        </a>, including the Limited Use requirements:
+      </p>
+      <ul>
+        <li>Google Drive access is requested solely after your explicit consent and is restricted to the hidden app data folder and the dedicated <code>My Digital Wallet Vault</code> folder created by the app.</li>
+        <li>We do not read unrelated Google Drive files, transfer Google Drive user data to advertising platforms, or use Google user data to train generalized AI/ML models.</li>
+      </ul>
+    </section>
+
+    <section id="data-safety" class="card">
+      <h2 class="section-title"><span class="section-num">8</span> Google Play Data Safety Summary</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Collected / Processed</th>
+              <th>Shared With Third Parties?</th>
+              <th>Purpose &amp; User Control</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Personal Info</strong> (Name, Email, User ID)</td>
+              <td>Optional (Signed-In Mode only)</td>
+              <td>No (stored in Firebase Auth / owner-only Firestore)</td>
+              <td>Account authentication &amp; cloud ledger ownership; bypassed in Personal Vault mode</td>
+            </tr>
+            <tr>
+              <td><strong>Financial Info</strong> (Ledgers, Accounts, Budgets, Loans, Debts)</td>
+              <td>Yes (User-entered)</td>
+              <td>No (processed by Gemini AI only when you invoke AI features)</td>
+              <td>Core personal finance tracking, reports, and optional cloud/Drive backup</td>
+            </tr>
+            <tr>
+              <td><strong>Photos</strong> (Receipts &amp; Profile Avatar)</td>
+              <td>Optional (User-initiated)</td>
+              <td>No (saved in profile or your own Google Drive)</td>
+              <td>Receipt attachment &amp; optional avatar customization</td>
+            </tr>
+            <tr>
+              <td><strong>App Interactions &amp; Security Tokens</strong></td>
+              <td>AI prompts (optional) &amp; App Check attestation</td>
+              <td>No marketing sharing</td>
+              <td>AI financial insights &amp; fraud/abuse prevention</td>
+            </tr>
+            <tr>
+              <td><strong>Approximate Country / Currency</strong></td>
+              <td>Onboarding setup only</td>
+              <td>No</td>
+              <td>Pre-selects local currency; user can override anytime</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="retention-deletion" class="card">
+      <h2 class="section-title"><span class="section-num">9</span> Data Retention, User Rights &amp; Account Deletion</h2>
+      <p>
+        We retain your financial records only for as long as you maintain them in the app or your cloud workspace.
+        Depending on your region (including GDPR, UK GDPR, and CCPA/CPRA), you have the right to access, export,
+        correct, or delete your personal information.
+      </p>
+
+      <h3>How to Delete Your Data or Request Account Deletion</h3>
+      <ol>
+        <li>
+          <strong>Offline Personal Vault Data:</strong> Delete individual records inside the app, clear the app’s
+          storage in Android Settings, or uninstall <strong>My Digital Wallet</strong> to permanently remove all local data.
+        </li>
+        <li>
+          <strong>In-App Record Deletion &amp; Trash Purge:</strong> Soft-deleted transactions can be permanently purged from
+          the Trash view, and accounts, budgets, goals, loans, assets, liabilities, and debts can be deleted inside their
+          respective screens.
+        </li>
+        <li>
+          <strong>Google Drive Backups:</strong> Delete the <code>My Digital Wallet Vault</code> folder in your Google
+          Drive and disconnect app access at any time from your
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.
+        </li>
+        <li>
+          <strong>Full Cloud Account &amp; Firestore Data Deletion Request:</strong> Because an automated one-tap full
+          cloud-account erasure button is not yet built directly into the mobile UI, you can request complete deletion of
+          your Firebase Authentication account and all associated Cloud Firestore records at any time by emailing
+          <a href="mailto:support.myapps.a2i@gmail.com?subject=Account%20and%20Data%20Deletion%20Request%20-%20My%20Digital%20Wallet">support.myapps.a2i@gmail.com</a>
+          from the Google email address associated with your account. Verified deletion requests are completed within
+          <strong>30 days</strong> (and we do not retain copies after deletion except as required by law).
+        </li>
+      </ol>
+    </section>
+
+    <section id="children-changes" class="card">
+      <h2 class="section-title"><span class="section-num">10</span> Children’s Privacy &amp; Policy Changes</h2>
+      <p>
+        <strong>Children’s Privacy:</strong> My Digital Wallet is not intended for or directed at children under the age
+        of 13 (or the minimum digital consent age in your jurisdiction, such as 16 in certain EEA countries). We do not
+        knowingly collect personal information from children. If you believe a child has provided personal information,
+        please contact us at <a href="mailto:support.myapps.a2i@gmail.com">support.myapps.a2i@gmail.com</a> for immediate deletion.
+      </p>
+      <p>
+        <strong>Changes to This Policy:</strong> We may update this Privacy Policy to reflect new features, legal
+        requirements, or Google Play policy updates. Any updates will be published on this page with a revised
+        “Effective &amp; Updated Date.”
+      </p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2 class="section-title"><span class="section-num">11</span> Contact &amp; Support</h2>
+      <p>
+        If you have questions about this Privacy Policy, your data rights, or account deletion, please contact us:
+      </p>
+      <div class="contact-box">
+        <div class="contact-item">
+          <span class="label">Support &amp; Privacy Email</span>
+          <a href="mailto:support.myapps.a2i@gmail.com">support.myapps.a2i@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="label">Developer Studio</span>
+          <strong>My Digital Wallet Studio</strong><br />
+          Package: <code>com.aistudio.clearledger.vkpqzm</code>
+        </div>
+        <div class="contact-item">
+          <span class="label">Community Support Group</span>
+          <a href="https://chat.whatsapp.com/LRjUPW44Xio3ib7FL5hMKn?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">
+            Join Official WhatsApp Support Group
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 My Digital Wallet Studio &bull; All Rights Reserved &bull; Last Updated: December 14, 2026
+    </footer>
+  </main>
+</body>
+</html>
