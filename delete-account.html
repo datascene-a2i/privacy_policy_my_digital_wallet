@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Account and Data Deletion Instructions for My Digital Wallet (com.aistudio.clearledger.vkpqzm) by My Digital Wallet Studio." />
+  <title>Delete Account &amp; Data — My Digital Wallet</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --primary: #059669;
+      --primary-soft: #ecfdf5;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --border: #e2e8f0;
+      --shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-subtle: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --primary: #34d399;
+        --primary-soft: rgba(16, 185, 129, 0.14);
+        --danger: #f87171;
+        --danger-soft: rgba(248, 113, 113, 0.14);
+        --border: #1f2937;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #064e3b 0%, #059669 65%, #0284c7 100%);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-weight: 800;
+    }
+    .hero p {
+      margin: 0;
+      opacity: 0.94;
+      color: #ffffff;
+    }
+    .meta {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: var(--text);
+    }
+    p, li { color: var(--text-muted); }
+    li strong { color: var(--text); }
+    ol, ul { padding-left: 22px; margin: 8px 0 14px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-subtle);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+    .cta-btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 20px;
+      background: var(--danger);
+      color: #ffffff;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .cta-btn:hover {
+      opacity: 0.92;
+      text-decoration: none;
+    }
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: var(--primary-soft);
+      padding: 14px 16px;
+      border-radius: 0 10px 10px 0;
+      margin-top: 14px;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Account &amp; Data Deletion — My Digital Wallet</h1>
+      <p>
+        Instructions for requesting permanent deletion of your <strong>My Digital Wallet</strong> account and
+        associated financial data provided by <strong>My Digital Wallet Studio</strong>.
+      </p>
+      <div class="meta">
+        <span><strong>App Name:</strong> My Digital Wallet</span>
+        <span><strong>Package ID:</strong> <code>com.aistudio.clearledger.vkpqzm</code></span>
+        <span><strong>Developer:</strong> My Digital Wallet Studio</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. How to Request Cloud Account &amp; Data Deletion</h2>
+      <p>
+        If you signed in to <strong>My Digital Wallet</strong> using Google Sign-In (OAuth / Firebase Authentication),
+        follow these steps to permanently delete your cloud account and all associated Cloud Firestore records:
+      </p>
+      <ol>
+        <li>
+          Send an email from the <strong>Google email address</strong> registered with your My Digital Wallet account to
+          <a href="mailto:support.myapps.a2i@gmail.com?subject=Account%20and%20Data%20Deletion%20Request%20-%20My%20Digital%20Wallet">support.myapps.a2i@gmail.com</a>.
+        </li>
+        <li>
+          Use the subject line: <code>Account and Data Deletion Request - My Digital Wallet</code>.
+        </li>
+        <li>
+          Include your registered Google account email address in the message body so we can verify ownership before erasure.
+        </li>
+      </ol>
+      <a class="cta-btn" href="mailto:support.myapps.a2i@gmail.com?subject=Account%20and%20Data%20Deletion%20Request%20-%20My%20Digital%20Wallet&amp;body=Please%20permanently%20delete%20my%20My%20Digital%20Wallet%20account%20and%20all%20associated%20cloud%20data.%0A%0ARegistered%20Google%20Email%3A%20">
+        Request Account Deletion via Email
+      </a>
+      <div class="callout">
+        <strong>Processing Timeline:</strong> Verified deletion requests are processed and completed within
+        <strong>30 days</strong>, and you will receive a confirmation email once deletion is complete.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. What Data Is Deleted vs. Retained</h2>
+      <ul>
+        <li>
+          <strong>Permanently Deleted:</strong> Your Firebase Authentication user record (UID, email, display name,
+          profile photo) and all Cloud Firestore data stored under your user account—including financial accounts,
+          transactions, categories, payment methods, budgets, savings goals, loans, credit card statements, assets,
+          liabilities, interpersonal debts, net worth snapshots, notifications, and audit logs.
+        </li>
+        <li>
+          <strong>Retained Data:</strong> Zero personal or financial ledger data is retained after deletion is completed,
+          except minimal support correspondence records if required by applicable law.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Deleting Local Device Data &amp; Google Drive Backups</h2>
+      <p>Because local backups and Google Drive files remain under your direct device/Google account control:</p>
+      <ul>
+        <li>
+          <strong>Offline Personal Vault / Device Data:</strong> You can delete individual items inside the app (and
+          purge items from the Trash view), or clear app storage / uninstall <strong>My Digital Wallet</strong> from your
+          Android device to remove all local records immediately.
+        </li>
+        <li>
+          <strong>Google Drive Backups (if enabled):</strong> Open your Google Drive, delete the
+          <code>My Digital Wallet Vault</code> folder, and revoke app access in your
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Related Privacy Documentation</h2>
+      <p>
+        For complete details on data handling, read our <a href="privacy-policy.html">Privacy Policy</a> or contact
+        <a href="mailto:support.myapps.a2i@gmail.com">support.myapps.a2i@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 My Digital Wallet Studio &bull; Package: com.aistudio.clearledger.vkpqzm &bull; Updated December 14, 2026
+    </footer>
+  </main>
+</body>
+</html>
